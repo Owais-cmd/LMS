@@ -15,7 +15,7 @@ export default function App() {
     const savedProblems = localStorage.getItem('leetcodeProblems')
     if (savedProblems) {
       setProblems(JSON.parse(savedProblems))
-    }
+    
   }, [])
 
   // Save problems to localStorage whenever they change
