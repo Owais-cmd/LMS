@@ -12,7 +12,7 @@ export default function App() {
 
   // Load problems from localStorage on initial render
   useEffect(() => {
-    const savedProblms = localStorage.getItem('leetcodeProblems')
+    const savedProms = localStorage.getItem('leetcodeProblems')
     if (savedProblems) {
       setProblems(JSON.parse(savedProblems))
     }
